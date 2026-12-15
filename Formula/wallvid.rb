@@ -1,34 +1,34 @@
 class Wallvid < Formula
-  desc "Play a folder of videos as your macOS desktop wallpaper"
+  desc "Turn your videos into a live desktop wallpaper"
   homepage "https://github.com/Amith-Abey-Stephen/wallvid"
-  url "https://github.com/Amith-Abey-Stephen/wallvid/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "822785b2c8c9d50beb3d71772d02cda13b4bd20f7d0f45b8078e53f11fefde12"
+  url "https://github.com/Amith-Abey-Stephen/wallvid/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "6cd13178c9a02c8dd83311af64a5a1ea1f608a398ecf199267485a6375cf58e3"
   license "MIT"
+
+  bottle do
+    root_url "https://github.com/Amith-Abey-Stephen/wallvid/releases/download/v0.1.2"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "12ce15b5ac35ca4f0356b260b86115caa6ed44d1ba3a6646a9ded48370ef6c5b"
+  end
 
   depends_on macos: :sonoma
 
   def install
+    ohai "Building wallvid for your Mac (about a minute)…"
     system "swift", "build", "--disable-sandbox", "-c", "release"
     bin.install ".build/release/wallvid"
   end
 
   def caveats
     <<~EOS
-      wallvid is installed!
+      ✓ wallvid is ready!
 
-      To get started, type:
+        Next step, type:   wallvid
 
-          wallvid
+        It walks you through choosing your videos (about 30 seconds),
+        then your wallpaper starts playing.
 
-      It asks a few simple questions (like which folder of videos to use)
-      and then starts your video wallpaper.
-
-      Later, type "wallvid" again for a menu to pause, skip to the next
-      video, change folders, or stop. Type "wallvid help" to see everything.
-
-      To remove wallvid completely:
-
-          wallvid login off && wallvid stop && brew uninstall wallvid
+        Help:        wallvid help
+        Uninstall:   wallvid login off && wallvid stop && brew uninstall wallvid
     EOS
   end
 
