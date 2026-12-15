@@ -1,13 +1,13 @@
 class Wallvid < Formula
   desc "Turn your videos into a live desktop wallpaper"
   homepage "https://github.com/Amith-Abey-Stephen/wallvid"
-  url "https://github.com/Amith-Abey-Stephen/wallvid/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "6cd13178c9a02c8dd83311af64a5a1ea1f608a398ecf199267485a6375cf58e3"
+  url "https://github.com/Amith-Abey-Stephen/wallvid/archive/refs/tags/v0.1.3.tar.gz"
+  sha256 "19a0e3ac2ba7ca79fa7c371505eeec2556dc97249426461d7649d205a5f158ed"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/Amith-Abey-Stephen/wallvid/releases/download/v0.1.2"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "12ce15b5ac35ca4f0356b260b86115caa6ed44d1ba3a6646a9ded48370ef6c5b"
+    root_url "https://github.com/Amith-Abey-Stephen/wallvid/releases/download/v0.1.3"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "cb5974e92083d0acd08d5b34a9d6877733a69c6a72669033027aef507ab71961"
   end
 
   depends_on macos: :sonoma
