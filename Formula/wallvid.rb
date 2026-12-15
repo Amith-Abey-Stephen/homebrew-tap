@@ -1,8 +1,8 @@
 class Wallvid < Formula
   desc "Play a folder of videos as your macOS desktop wallpaper"
   homepage "https://github.com/Amith-Abey-Stephen/wallvid"
-  url "https://github.com/Amith-Abey-Stephen/wallvid/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "711a77f9e62950e3b1a5f9d7edc6efb8e600ae37df100f3da815e92b2b29cc53"
+  url "https://github.com/Amith-Abey-Stephen/wallvid/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "822785b2c8c9d50beb3d71772d02cda13b4bd20f7d0f45b8078e53f11fefde12"
   license "MIT"
 
   depends_on macos: :sonoma
